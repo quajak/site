@@ -131,7 +131,7 @@ sections:
           date_start: '2016-06-14'
           # date_end: '2016-06-01'
           description: |-
-            Implemented linear least squares for multiclass classification of geographic coordinates
+            Introduction to machine learning, focusing on multiclass classification
           organization: Fraunhofer Institute for Intelligent Analysis and Information Systems, St. Augustin, Germany
           organisation_url: fiais
           title: 'Student Internship'
@@ -144,6 +144,12 @@ sections:
       subtitle:
       date_format: Jan 2006
       items:
+        - certificate_url: ''
+          date_start: '2026-01-01'
+          organization: University of Toronto
+          organization_url: https://www.utoronto.ca/
+          title: Teaching Assistant, CSC311 (Introduction to Machine Learning)
+          url: ''
         - certificate_url: ''
           date_start: '2026-01-01'
           organization: University of Toronto
@@ -205,7 +211,7 @@ sections:
           date_start: '2019-09-01'
           date_end: '2024-04-30'
           description: |3-
-              GPA: 3.96/4.0
+              GPA: 3.97/4.0
 
               Programs:
               
@@ -231,33 +237,31 @@ sections:
               </p>
 
               * 2020, 2023 - Dean's List Scholar
-              * 2019 - 2020 - Millard Scholarship ($1208)
-              * 2022 - 2023 - Dr. James A. & Connie P. Dickson Scholarship In Science & Mathematics ($500): Recognizes best University College students in science and mathematics
-              * 2022 - 2023 - University of Toronto Scholar ($1500): Recognizes the most outstanding students across all three campuses of the University of Toronto 
-              * 2024 Computing Research Association's Outstanding Undergraduate Researcher Award Honorable Mention 
+              * 2019 - Millard Scholarship ($1208)
+              * 2023 - Dr. James A. & Connie P. Dickson Scholarship in Science & Mathematics ($500)
+              * 2023 - University of Toronto Scholar ($1500): Recognizes the most outstanding students across all three campuses of the University of Toronto 
+              * 2023 - Computing Research Association Outstanding Undergraduate Researcher Award Honorable Mention
         - title: Bachelor of Science - Exchange
-          company: Technical University of Darmstadt
+          company: Rhein-Main University Cooperation
           company_url: ''
-          company_logo: darmstadt
-          location: Darmstadt, Germany
-          date_start: '2021-05-01'
-          date_end: '2021-10-01'
-          description: |-            
-            Courses covering: 
-            * Statistical Machine Learning
-            * Natural Language Processing using Deep Learning
-        - title: Bachelor of Science - Exchange
-          company: Johannes Gutenberg University Mainz
-          company_url: ''
-          company_logo: mainz
-          location: Mainz, Germany
+          company_logo: ''
+          location: Mainz and Darmstadt, Germany
           date_start: '2020-11-01'
-          date_end: '2021-10-01'
+          date_end: '2021-08-31'
           description: |-
-            Courses covering: 
-            * Linear Algebra 
-            * Probability and Statistics
-            * Numerical Methods
+            B.S. Mathematics Major with Computer Science Minor at Johannes Gutenberg University Mainz and Technische Universität Darmstadt <br>
+            GPA: 3.8/4.0; courses recognized as transfer credits by the University of Toronto
+        - title: Bilingual Diploma of the International Baccalaureate
+          company: Metropolitan School Frankfurt
+          company_url: ''
+          company_logo: ''
+          location: Frankfurt, Germany
+          date_start: '2007-08-01'
+          date_end: '2019-06-30'
+          description: |-
+            Score: 43/45 with Higher Level subjects in Mathematics, Physics, and Chemistry
+    design:
+      columns: '1'
     design:
       columns: '1'
 

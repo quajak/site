@@ -22,17 +22,22 @@ organizations:
     url: https://www.utoronto.ca/
 
 # Short bio (displayed in user profile at end of posts)
-bio: Computer Science PhD Student working on Robotics
+bio: Computer Science PhD student researching robust robot manipulation and vision-language-action models
 
 # Interests to show in About widget
 interests:
   - Artificial Intelligence
   - Robotics
-  - Large Models
+  - Reinforcement Learning
+  - Vision-Language-Action Models
+  - Vision-Language Models
 
 # Education to show in About widget
 education:
   courses:
+    - course: PhD in Computer Science
+      institution: University of Toronto, Canada
+      year: 2024–present
     - course: BSc Computer Science Specialist and Mathematics Major
       institution: University of Toronto, Canada
       year: 2024
@@ -80,9 +85,8 @@ email: ''
 highlight_name: true
 ---
 
-I am a second-year PhD student at the University of Toronto supervised by Professor Gilitschenski at the [Toronto ISL lab](https://tisl.cs.toronto.edu/).
-My work focuses on robust and reliable robotics systems using VLM and VLAs.
+I am a third-year PhD student at the University of Toronto supervised by Professor Gilitschenski at the [Toronto ISL lab](https://tisl.cs.toronto.edu/).
+My research focuses on policy learning for robot manipulation, especially generalizable and robust vision-language-action models.
 
-For my research during my undergraduate degree at the University of Toronto, I received an honorable mention at the CRA's Outstanding Undergraduate Researcher Awards (2024).
-Beyond researching object-centric reinforcement learning at TISL, I combined graph neural networks and reinforcement learning to optimize traffic flow at intersections during an internship at Bosch Corporate Research. We were able to train models that outperformed traditional approaches and generalised well to unseen intersection layouts.
-Building on this experience, I applied geometric deep learning, under the supervision of [Professor Engels](https://www.cs.toronto.edu/~sengels/), to the problem of learning strategies for the deck-building game Dominion. The resulting agent were able to learn strategies previously only seen in human play on a wider set of game configurations.
+During my undergraduate studies at the University of Toronto, I received an honorable mention in the Computing Research Association's Outstanding Undergraduate Researcher Award program.
+My previous research includes object-oriented reinforcement learning with foundational computer vision models at TISL, and graph neural networks and reinforcement learning for traffic management during an internship at Bosch Corporate Research. I also applied geometric deep learning to learning strategies for the deck-building game Dominion under the supervision of [Professor Engels](https://www.cs.toronto.edu/~sengels/).
