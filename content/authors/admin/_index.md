@@ -32,6 +32,13 @@ interests:
   - Vision-Language-Action Models
   - Vision-Language Models
 
+# Awards to show in About widget
+awards:
+  - date: 01/2024
+    title: Honorable Mention, Outstanding Undergraduate Researcher Award
+    organization: CRA (Computing Research Association)
+    location: Washington, DC, USA
+
 # Education to show in About widget
 education:
   courses:
@@ -85,8 +92,10 @@ email: ''
 highlight_name: true
 ---
 
-I am a third-year PhD student at the University of Toronto supervised by Professor Gilitschenski at the [Toronto ISL lab](https://tisl.cs.toronto.edu/).
+I am a third-year PhD student at the University of Toronto supervised by [Professor Gilitschenski](https://tisl.cs.toronto.edu/people/Igor%20Gilitschenski) at the [Toronto ISL lab](https://tisl.cs.toronto.edu/).
 My research focuses on policy learning for robot manipulation, especially generalizable and robust vision-language-action models.
+Recent work and ongoing work focuses on how we can embed additional structure within the behavior cloning framework so that models capture the correct causal relationships allowing them to generalize better.
 
 During my undergraduate studies at the University of Toronto, I received an honorable mention in the Computing Research Association's Outstanding Undergraduate Researcher Award program.
-My previous research includes object-oriented reinforcement learning with foundational computer vision models at TISL, and graph neural networks and reinforcement learning for traffic management during an internship at Bosch Corporate Research. I also applied geometric deep learning to learning strategies for the deck-building game Dominion under the supervision of [Professor Engels](https://www.cs.toronto.edu/~sengels/).
+My previous research includes object-oriented reinforcement learning with foundational computer vision models at TISL, and graph neural networks and reinforcement learning for traffic management during an internship at Bosch Corporate Research.
+I also applied geometric deep learning to learning strategies for the deck-building game Dominion under the supervision of [Professor Engels](https://www.cs.toronto.edu/~sengels/).
