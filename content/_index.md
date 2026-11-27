@@ -40,6 +40,17 @@ sections:
       view: citation
   - block: accomplishments
     content:
+      title: AWARDS
+      date_format: Jan 2006
+      items:
+        - certificate_url: ''
+          date_start: '2024-01-01'
+          description: Washington, DC, USA
+          organization: CRA (Computing Research Association)
+          title: Honorable Mention, Outstanding Undergraduate Researcher Award
+          url: ''
+  - block: accomplishments
+    content:
       # Note: `&shy;` is used to add a 'soft' hyphen in a long heading.
       title: EXPERIENCE
       subtitle:

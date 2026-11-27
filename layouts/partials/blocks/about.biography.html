@@ -80,23 +80,6 @@
     </div>
     {{ end }}
 
-    {{ with $person.awards }}
-    <div class="mb-4">
-      <div class="section-subheading">{{ "Awards" | markdownify }}</div>
-      <ul class="ul-edu fa-ul mb-0">
-        {{ range . }}
-        <li>
-          <i class="fa-li fa-solid fa-award"></i>
-          <div class="description">
-            <p class="course">{{ with .date }}{{ . }} — {{ end }}{{ .title }}</p>
-            <p class="institution">{{ .organization }}{{ with .location }}, {{ . }}{{ end }}</p>
-          </div>
-        </li>
-        {{ end }}
-      </ul>
-    </div>
-    {{ end }}
-
     <div class="row">
 
       {{ with $person.interests }}
