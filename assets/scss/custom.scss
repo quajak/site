@@ -15,7 +15,22 @@
 }
 
 .author-notes {
-    filter: invert(1);
+    color: #6c757d;
+}
+
+.author-notes::before {
+    content: "i";
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 1.15em;
+    height: 1.15em;
+    border: 1px solid currentColor;
+    border-radius: 50%;
+    font-family: Arial, sans-serif;
+    font-size: 0.75em;
+    font-style: normal;
+    font-weight: normal;
 }
 
 ul.ul-interests li {
