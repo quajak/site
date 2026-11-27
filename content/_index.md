@@ -47,6 +47,7 @@ sections:
           date_start: '2024-01-01'
           description: Washington, DC, USA
           organization: CRA (Computing Research Association)
+          svg_icon: 'https://s8968.pcdn.co/wp-content/uploads/2015/05/logo.png'
           title: Honorable Mention, Outstanding Undergraduate Researcher Award
           url: ''
   - block: accomplishments

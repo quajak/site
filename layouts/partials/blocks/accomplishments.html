@@ -15,12 +15,17 @@
   {{ range $idx, $key := sort $block.content.items ".date_start" "desc" }}
     <div class="card experience course">
       <div class="card-body">
-        {{- $svg_icon := resources.Get (printf "media/icons/brands/%s.png" .organisation_url) -}}
+        {{- $svg_icon := .svg_icon -}}
+        {{- if not $svg_icon -}}
+          {{- with resources.Get (printf "media/icons/brands/%s.png" .organisation_url) -}}
+            {{- $svg_icon = .RelPermalink -}}
+          {{- end -}}
+        {{- end -}}
         {{- if $svg_icon }}
         <div class="d-flex justify-content-start">
           <div class="col-4 d-flex justify-content-center align-items-center">
             {{- with .organization_url}}<a style="display: block;" href="{{.}}" target="_blank" rel="noopener">{{end -}}
-            <img src="{{ $svg_icon.RelPermalink }}" style="height:56px" alt="{{.organization | plainify}}" loading="lazy">
+            <img src="{{ $svg_icon }}" style="height:56px" alt="{{.organization | plainify}}" loading="lazy">
             {{- with .organization_url}}</a>{{end -}}
           </div>
           <div>
