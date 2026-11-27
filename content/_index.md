@@ -47,8 +47,7 @@ sections:
       items:
         - certificate_url: ''
           date_start: '2024-01-01'
-          description: Washington, DC, USA
-          organization: CRA (Computing Research Association)
+          organization: CRA (Computing Research Association), Washington, DC, USA
           svg_icon: 'https://s8968.pcdn.co/wp-content/uploads/2015/05/logo.png'
           title: Honorable Mention, Outstanding Undergraduate Researcher Award
           url: ''
@@ -258,7 +257,7 @@ sections:
         - title: Bachelor of Science - Exchange
           company: Rhein-Main University Cooperation
           company_url: ''
-          company_logo: ''
+          company_logo: rhein-main
           location: Mainz and Darmstadt, Germany
           date_start: '2020-11-01'
           date_end: '2021-08-31'
@@ -268,7 +267,7 @@ sections:
         - title: Bilingual Diploma of the International Baccalaureate
           company: Metropolitan School Frankfurt
           company_url: ''
-          company_logo: ''
+          company_logo: msf
           location: Frankfurt, Germany
           date_start: '2007-08-01'
           date_end: '2019-06-30'
