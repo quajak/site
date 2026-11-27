@@ -23,7 +23,7 @@
         {{- end -}}
         {{- if $svg_icon }}
         <div class="d-flex justify-content-start">
-          <div class="col-4 d-flex justify-content-center align-items-center">
+          <div class="col-{{ $block.design.logo_columns | default 4 }} d-flex justify-content-center align-items-center">
             {{- with .organization_url}}<a style="display: block;" href="{{.}}" target="_blank" rel="noopener">{{end -}}
             <img src="{{ $svg_icon }}" style="height:56px" alt="{{.organization | plainify}}" loading="lazy">
             {{- with .organization_url}}</a>{{end -}}

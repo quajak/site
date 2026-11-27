@@ -39,6 +39,8 @@ sections:
       columns: '1'
       view: citation
   - block: accomplishments
+    design:
+      logo_columns: 2
     content:
       title: AWARDS
       date_format: Jan 2006
