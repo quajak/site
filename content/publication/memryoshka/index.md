@@ -2,8 +2,8 @@
 title: 'Memryoshka: Adaptive-Fidelity Video Memory for Streaming VLMs'
 
 authors:
-  - Ahmadreza Jeddi*
-  - Enming Zhang*
+  - Ahmadreza Jeddi
+  - Enming Zhang
   - admin
   - Shivam Chandhok
   - Mozhgan Nasr Azadani
@@ -14,6 +14,10 @@ authors:
   - Konstantinos G. Derpanis
   - Marco Pavone
   - Babak Taati
+
+author_notes:
+  - Equal contribution
+  - Equal contribution
 
 date: '2026-11-01T00:00:00Z'
 doi: ''

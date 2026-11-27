@@ -2,10 +2,16 @@
 title: 'ELMO: Emergent Representations in Imitation Learning via Dynamic Hierarchical Action Chunking'
 
 authors:
-  - Jasper Gerigk*
-  - Yang Xu*
+  - admin
+  - Yang Xu
   - Nicholas Rhinehart
   - Igor Gilitschenski
+
+author_notes:
+  - Equal contribution
+  - Equal contribution
+  - Equal supervision
+  - Equal supervision
 
 date: '2026-11-01T00:00:00Z'
 doi: ''
